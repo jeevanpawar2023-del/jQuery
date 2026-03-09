@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AJAX Search Suggestion</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+        #search-box{
+            width:300px;
+            padding:8px;
+        }
+
+        #suggestions{
+            width:300px;
+            border:1px solid #ccc;
+            display:none;
+            position:absolute;
+            background:white;
+        }
+
+        .suggest-item{
+            padding:8px;
+            cursor:pointer;
+        }
+
+        .suggest-item:hover{
+            background:#f2f2f2;
+        }
+    </style>
+</head>
+
+<body>
+
+<input type="text" id="search-box" placeholder="Search here...">
+
+<div id="suggestions"></div>
+
+</body>
+</html>
